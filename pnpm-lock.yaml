@@ -13,7 +13,7 @@ importers:
         version: 4.3.5
       tailwindcss:
         specifier: ^4.3.0
-        version: 4.3.0
+        version: 4.3.5
 
 packages:
 
@@ -328,9 +328,6 @@ packages:
     resolution: {integrity: sha512-UXWMKhLOwVKb728IUtQPXxfYU+usdybtUrK/8uGE8CQMvrhOpwvzDBwj0QhSL7MQc7vIsISBG8VQ8+IDQxpfQA==}
     engines: {node: '>=0.10.0'}
 
-  tailwindcss@4.3.0:
-    resolution: {integrity: sha512-y6nxMGB1nMW9R6k96e5gdIFzcfL/gTJRNaqGes1YvkLnPVXzWgbqFF2yLC0T8G774n24cx3Pe8XrKoniCOAH+Q==}
-
   tailwindcss@4.3.5:
     resolution: {integrity: sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==}
 
@@ -567,8 +564,6 @@ snapshots:
   picomatch@4.0.7: {}
 
   source-map-js@1.2.1: {}
-
-  tailwindcss@4.3.0: {}
 
   tailwindcss@4.3.5: {}
 
