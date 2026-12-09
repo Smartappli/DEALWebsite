@@ -2,6 +2,8 @@
 
 Static Progressive Web App for presenting DEALIoT, DEALHost, DEALData and DEALInterface.
 
+To preview an English copy change, serve the repository root and open the home page. To update a translation, edit the shared translation source and regenerate the localized pages using the instructions below. [Local preview](#local-preview) · [Languages](#languages)
+
 ## Public Repositories
 
 - ArchiDEAL: https://github.com/Smartappli/ArchiDEAL
@@ -90,3 +92,7 @@ already published by the local ArchiDEAL APISIX gateway:
 ```bash
 python -m http.server 8086 --directory .
 ```
+
+## License
+
+The website's original source is distributed under the GNU Affero General Public License v3. Bundled packages and third-party assets retain their respective notices. [Project license](LICENSE)
